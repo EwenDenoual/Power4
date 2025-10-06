@@ -1,7 +1,7 @@
 package main
 
-import "fmt"
+import power4 "power4/src"
 
 func main() {
-	fmt.Println("Hello World")
+	power4.Power()
 }
